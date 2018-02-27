@@ -3,7 +3,7 @@
   * Filter by Official Events, Shadow Events, All Events, Followed Events
   * Follow / Unfollow events
   * Jump to today
-  * (something?)
+  * Jump to top
   * Search
 * Twitarr Stream
   * Post new message
