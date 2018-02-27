@@ -13,6 +13,7 @@
   * Favourite a tweet
   * Show only mentions of your account
   * Show only favourited tweets
+  * See a tweet's thread
 * Seamail
   * See existing private chats
   * Create new private chat
