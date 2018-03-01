@@ -1,6 +1,6 @@
 - [ ] Information about today: theme, port, date, timezone
 - [ ] Calendar of events
-  - [ ] List of events, sorted by time
+  - [x] List of events, sorted by time
   - [ ] Filter by Official Events, Shadow Events, All Events, Followed Events
   - [ ] Follow / Unfollow events
   - [ ] Jump to today
