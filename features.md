@@ -1,3 +1,6 @@
+Regular font: features needed for parity with existing app
+_Italics_: desireable new features
+
 - [ ] Information about today: theme, port, date, timezone
 - [ ] Calendar of events
   - [x] List of events, sorted by time
