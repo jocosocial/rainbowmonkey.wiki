@@ -41,12 +41,12 @@ _Italics_: desireable new features
   - [ ] Save / Reset changed fields
 - [ ] Announcements page
 - [ ] Link to forums
-- [ ] List of ship Amenities
-- [ ] List of ports and themes
-  - [ ] Day
-  - [ ] Port name
-  - [ ] Arrive / Depart times
-  - [ ] Theme
-- [ ] Deck maps
+- [ ] ~~List of ship Amenities~~ This information is provided by the ship in more detail.
+- [ ] ~~List of ports and themes~~ Should be redundant with event calendar.
+  - [ ] ~~Day~~
+  - [ ] ~~Port name~~
+  - [ ] ~~Arrive / Depart times~~
+  - [ ] ~~Theme~~
+- [x] Deck maps
 - [ ] Karaoke song list
 - [x] About page
