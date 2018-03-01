@@ -49,4 +49,4 @@ _Italics_: desireable new features
   - [ ] Theme
 - [ ] Deck maps
 - [ ] Karaoke song list
-- [ ] About page
+- [x] About page
