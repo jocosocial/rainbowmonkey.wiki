@@ -1,4 +1,5 @@
 Regular font: features needed for parity with existing app
+
 _Italics_: desireable new features
 
 - [ ] Information about today: theme, port, date, timezone
@@ -9,6 +10,7 @@ _Italics_: desireable new features
   - [ ] Jump to today
   - [ ] Jump to top
   - [ ] Search
+  - [ ] _Grid view: Turn the phone sideways to see the calendar visualy instead of as a simple list_
 - [ ] Twitarr Stream
   - [ ] Post new message
     - [ ] Post text
