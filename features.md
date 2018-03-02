@@ -5,7 +5,7 @@ _Italics_: desireable new features
 - [ ] ~~Information about today: theme, port, date, timezone~~ (This was hard-coded.)
 - [ ] Calendar of events
   - [x] List of events, sorted by time
-  - [ ] Filter by Official Events, Shadow Events, All Events, Followed Events
+  - [ ] Filter by ~~Official Events, Shadow Events, All Events,~~ Followed Events
   - [ ] Follow / Unfollow events
   - [ ] Jump to today
   - [ ] Jump to top
@@ -28,7 +28,7 @@ _Italics_: desireable new features
   - [ ] Log in / Log out
   - [ ] Set the Twitarr URL
   - [ ] Set the polling interval
-  - [ ] Clear the cache
+  - [ ] ~~Clear the cache~~
 - [ ] Edit profile
   - [ ] Photo
   - [ ] Display name
@@ -40,14 +40,15 @@ _Italics_: desireable new features
   - [ ] Whether to make the e-mail address public
   - [ ] Save / Reset changed fields
 - [ ] Announcements page
-- [ ] Link to forums
+- [ ] ~~Link to forums~~
+- [ ] Forums
 - [ ] ~~List of ship Amenities~~ This information is provided by the ship in more detail.
 - [ ] ~~List of ports and themes~~ Should be redundant with event calendar.
   - [ ] ~~Day~~
   - [ ] ~~Port name~~
   - [ ] ~~Arrive / Depart times~~
   - [ ] ~~Theme~~
-- [ ] _Looking For Group: a sub-chat based around a topic for people trying to organize; offer public spaces (lido, game room) or stateroom \# as options for space_
+- [ ] _Looking For Group: a sub-chat based around a topic for people trying to organize; offer public spaces (lido, game room) or stateroom number as options for space_
 - [x] Deck maps
-- [ ] Karaoke song list
+- [x] Karaoke song list
 - [x] About page
