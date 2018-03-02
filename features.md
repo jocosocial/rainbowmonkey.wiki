@@ -24,6 +24,7 @@ _Italics_: desireable new features
   - [ ] See existing private chats
   - [ ] Create new private chat
   - [ ] Reply to existing chat
+- [ ] _Create account_ (needs server support)
 - [ ] Settings
   - [ ] Log in / Log out
   - [ ] Set the Twitarr URL
@@ -48,7 +49,7 @@ _Italics_: desireable new features
   - [ ] ~~Port name~~
   - [ ] ~~Arrive / Depart times~~
   - [ ] ~~Theme~~
-- [ ] _Looking For Group: a sub-chat based around a topic for people trying to organize; offer public spaces (lido, game room) or stateroom number as options for space_
+- [ ] _Looking For Group: a sub-chat based around a topic for people trying to organize; offer public spaces (lido, game room) or stateroom number as options for space_ (needs server support)
 - [x] Deck maps
 - [x] Karaoke song list
 - [x] About page
