@@ -24,9 +24,9 @@ _Italics_: desireable new features
   - [ ] See existing private chats
   - [ ] Create new private chat
   - [ ] Reply to existing chat
-- [ ] _Create account_ (needs server support)
+- [x] Create account
 - [ ] Settings
-  - [ ] Log in / Log out
+  - [x] Log in / Log out
   - [ ] Set the Twitarr URL
   - [ ] Set the polling interval
   - [ ] ~~Clear the cache~~
