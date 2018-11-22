@@ -21,8 +21,9 @@ _Italics_: desireable new features
   - [ ] Show only favourited tweets
   - [ ] See a tweet's thread
 - [ ] Seamail
-  - [ ] See existing private chats
-  - [ ] Create new private chat
+  - [x] See existing private chats
+    - [ ] unescape hTML
+  - [x] Create new private chat
   - [ ] Reply to existing chat
 - [x] Create account
 - [ ] Settings
