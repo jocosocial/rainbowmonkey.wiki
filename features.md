@@ -20,11 +20,11 @@ _Italics_: desireable new features
   - [ ] Show only mentions of your account
   - [ ] Show only favourited tweets
   - [ ] See a tweet's thread
-- [ ] Seamail
+- [x] Seamail
   - [x] See existing private chats
-    - [ ] unescape hTML
+    - [x] unescape hTML
   - [x] Create new private chat
-  - [ ] Reply to existing chat
+  - [x] Reply to existing chat
 - [x] Create account
 - [ ] Settings
   - [x] Log in / Log out
