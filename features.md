@@ -20,30 +20,38 @@ _Italics_: desireable new features
   - [ ] Show only mentions of your account
   - [ ] Show only favourited tweets
   - [ ] See a tweet's thread
+  - [ ] Moderation
 - [x] Seamail
   - [x] See existing private chats
-    - [x] unescape hTML
+    - [x] unescape HTML
   - [x] Create new private chat
   - [x] Reply to existing chat
 - [x] Create account
-- [ ] Settings
+- [x] Settings
   - [x] Log in / Log out
-  - [ ] Set the Twitarr URL
-  - [ ] Set the polling interval
+  - [x] Set the Twitarr URL
+  - [ ] ~~Set the polling interval~~
   - [ ] ~~Clear the cache~~
 - [ ] Edit profile
   - [ ] Photo
-  - [ ] Display name
-  - [ ] Real name
-  - [ ] Room number
-  - [ ] Home
-  - [ ] Current location
-  - [ ] E-mail address
+  - [x] Display name
+  - [x] Real name
+  - [x] Room number
+  - [x] Home
+  - [x] Current location
+  - [x] E-mail address
   - [ ] Whether to make the e-mail address public
-  - [ ] Save / Reset changed fields
+  - [ ] ~~Save / Reset changed fields~~ editing is live
+- [ ] View profile
 - [ ] Announcements page
 - [ ] ~~Link to forums~~
 - [ ] Forums
+  - [ ] View forum list
+  - [ ] View forum
+  - [ ] Post new forum
+  - [ ] Reply to forum
+  - [ ] Search
+  - [ ] Moderation
 - [ ] ~~List of ship Amenities~~ This information is provided by the ship in more detail.
 - [ ] ~~List of ports and themes~~ Should be redundant with event calendar.
   - [ ] ~~Day~~
