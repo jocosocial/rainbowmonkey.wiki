@@ -21,19 +21,25 @@ _Italics_: desireable new features
   - [ ] Show only favourited tweets
   - [ ] See a tweet's thread
   - [ ] Moderation
-- [x] Seamail
+- [ ] Seamail
   - [x] See existing private chats
     - [x] unescape HTML
   - [x] Create new private chat
   - [x] Reply to existing chat
-- [x] Create account
+  - [ ] List participants at the top of the chat
+  - [ ] Tapping a participant avatar should show their profile
+- [ ] Create account
+  - [ ] Make it a full page instead of a dialog
+  - [ ] Show the THO disclaimer
+  - [ ] Show and send the per-cabin code field
+  - [ ] Show and send the display name field
 - [x] Settings
   - [x] Log in / Log out
   - [x] Set the Twitarr URL
   - [ ] ~~Set the polling interval~~
   - [ ] ~~Clear the cache~~
 - [ ] Edit profile
-  - [ ] Photo
+  - [x] Photo
   - [x] Display name
   - [x] Real name
   - [x] Room number
@@ -58,7 +64,9 @@ _Italics_: desireable new features
   - [ ] ~~Port name~~
   - [ ] ~~Arrive / Depart times~~
   - [ ] ~~Theme~~
+- [ ] Server-provided help screen
 - [ ] _Looking For Group: a sub-chat based around a topic for people trying to organize; offer public spaces (lido, game room) or stateroom number as options for space_ (needs server support)
 - [x] Deck maps
 - [x] Karaoke song list
 - [x] About page
+- [ ] Global search
