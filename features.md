@@ -70,4 +70,5 @@ _Italics_: desireable new features
 - [x] Deck maps
 - [x] Karaoke song list
 - [x] About page
-- [ ] Global search
+- [ ] _Global search_
+- [ ] Handle image loading failures more gracefully
