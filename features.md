@@ -9,7 +9,8 @@ _Italics_: desireable new features
   - [ ] Basic notifications on iOS
   - [ ] Background notifications on Android
   - [ ] Pretty notifications on Android
-  - [ ] Tapping notification jumps to thread.
+  - [ ] Tapping notification jumps to thread
+  - [ ] Inline reply in notifications
 - [ ] ~~Information about today: theme, port, date, timezone~~ (This was hard-coded.)
 - [ ] Calendar of events
   - [x] List of events, sorted by time
