@@ -2,7 +2,14 @@ Regular font: features needed for parity with existing app
 
 _Italics_: desireable new features
 
+- [ ] App icon
 - [ ] _Push notifications_
+  - [x] Basic notifications on Android
+  - [ ] Background notifications on Android
+  - [ ] Basic notifications on iOS
+  - [ ] Background notifications on Android
+  - [ ] Pretty notifications on Android
+  - [ ] Tapping notification jumps to thread.
 - [ ] ~~Information about today: theme, port, date, timezone~~ (This was hard-coded.)
 - [ ] Calendar of events
   - [x] List of events, sorted by time
