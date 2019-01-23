@@ -35,7 +35,7 @@ _Italics_: desireable new features
     - [x] unescape HTML
   - [x] Create new private chat
   - [x] Reply to existing chat
-  - [ ] List participants at the top of the chat
+  - [x] List participants at the top of the chat
   - [ ] Tapping a participant avatar should show their profile
 - [ ] Create account
   - [x] Create account support
