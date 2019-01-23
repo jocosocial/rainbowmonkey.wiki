@@ -38,6 +38,7 @@ _Italics_: desireable new features
   - [ ] List participants at the top of the chat
   - [ ] Tapping a participant avatar should show their profile
 - [ ] Create account
+  - [x] Create account support
   - [ ] Make it a full page instead of a dialog
   - [ ] Show the THO disclaimer
   - [ ] Show and send the per-cabin code field
