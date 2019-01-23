@@ -5,11 +5,14 @@ _Italics_: desireable new features
 - [ ] App icon
 - [ ] _Push notifications_
   - [x] Basic notifications on Android
-  - [ ] Background notifications on Android
+  - [x] Notifications appear when app is running and on an unrelated screen
+  - [ ] Notifications appear when app is running and showing thread in which new messages appear
+  - [ ] Notifications appear when app is not running
   - [ ] Basic notifications on iOS
-  - [ ] Background notifications on Android
+  - [ ] Background notifications on iOS
   - [ ] Pretty notifications on Android
-  - [ ] Tapping notification jumps to thread
+  - [x] Tapping notification jumps to thread when app isn't running
+  - [ ] Tapping notification jumps to thread when app is running
   - [ ] Inline reply in notifications
 - [ ] ~~Information about today: theme, port, date, timezone~~ (This was hard-coded.)
 - [ ] Calendar of events
@@ -36,12 +39,13 @@ _Italics_: desireable new features
   - [x] Create new private chat
   - [x] Reply to existing chat
   - [x] List participants at the top of the chat
+  - [ ] Thread view is pretty
   - [ ] Tapping a participant avatar should show their profile
 - [ ] Create account
   - [x] Create account support
-  - [ ] Make it a full page instead of a dialog
+  - [x] Make it a full page instead of a dialog
   - [ ] Show the THO disclaimer
-  - [ ] Show and send the per-cabin code field
+  - [x] Show and send the per-cabin code field
   - [ ] Show and send the display name field
 - [x] Settings
   - [x] Log in / Log out
@@ -81,3 +85,4 @@ _Italics_: desireable new features
 - [x] About page
 - [ ] _Global search_
 - [ ] Handle image loading failures more gracefully
+- [ ] Force refresh (for calendar especially, since we only check once an hour)
