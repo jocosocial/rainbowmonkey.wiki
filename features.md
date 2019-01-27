@@ -3,6 +3,7 @@ _Italics_: desireable new features<br>
 **Bold**: critical
 
 - [ ] **App icon**
+- [ ] **Publish to app stores**
 - [ ] _Push notifications_
   - [x] Basic notifications on Android
   - [x] Notifications appear when app is running and on an unrelated screen
