@@ -24,6 +24,9 @@ _Italics_: desireable new features
   - [ ] Search
   - [ ] _Grid view: Turn the phone sideways to see the calendar visualy instead of as a simple list_
 - [ ] Twitarr Stream
+  - [x] See text posts
+  - [ ] See image posts
+  - [ ] Support custom emoji (`:foo`)
   - [ ] Post new message
     - [ ] Post text
     - [ ] Post image
@@ -32,21 +35,25 @@ _Italics_: desireable new features
   - [ ] Show only mentions of your account
   - [ ] Show only favourited tweets
   - [ ] See a tweet's thread
+  - [ ] Search by hashtag (`#foo`)
+  - [ ] Tapping a participant avatar should show their profile
+  - [ ] Tapping someone's name (`@foo`) should show their profile
   - [ ] Moderation
 - [ ] Seamail
   - [x] See existing private chats
-    - [x] unescape HTML
   - [x] Create new private chat
   - [x] Reply to existing chat
   - [x] List participants at the top of the chat
   - [ ] Thread view is pretty
   - [ ] Tapping a participant avatar should show their profile
+  - [ ] Tapping someone's name (`@foo`) should show their profile
 - [ ] Create account
   - [x] Create account support
   - [x] Make it a full page instead of a dialog
   - [ ] Show the THO disclaimer
   - [x] Show and send the per-cabin code field
   - [ ] Show and send the display name field
+  - [ ] Remove e-mail, q&a fields
 - [x] Settings
   - [x] Log in / Log out
   - [x] Set the Twitarr URL
@@ -62,7 +69,8 @@ _Italics_: desireable new features
   - [x] E-mail address
   - [ ] Whether to make the e-mail address public
   - [ ] ~~Save / Reset changed fields~~ editing is live
-- [ ] View profile
+  - [ ] Remove e-mail, q&a fields
+- [ ] View someone else's profile
 - [ ] Announcements page
 - [ ] ~~Link to forums~~
 - [ ] Forums
