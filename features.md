@@ -1,8 +1,8 @@
-Regular font: features needed for parity with existing app
+Regular font: features needed for parity with existing app<br>
+_Italics_: desireable new features<br>
+**Bold**: critical
 
-_Italics_: desireable new features
-
-- [ ] App icon
+- [ ] **App icon**
 - [ ] _Push notifications_
   - [x] Basic notifications on Android
   - [x] Notifications appear when app is running and on an unrelated screen
@@ -17,19 +17,20 @@ _Italics_: desireable new features
 - [ ] ~~Information about today: theme, port, date, timezone~~ (This was hard-coded.)
 - [ ] Calendar of events
   - [x] List of events, sorted by time
-  - [ ] Filter by ~~Official Events, Shadow Events, All Events,~~ Followed Events
-  - [ ] Follow / Unfollow events
-  - [ ] Jump to today
+  - [ ] **Filter by** ~~Official Events, Shadow Events, All Events,~~ **Followed Events**
+  - [ ] **Follow / Unfollow events**
+  - [ ] **Jump to today**
   - [ ] Jump to top
   - [ ] Search
   - [ ] _Grid view: Turn the phone sideways to see the calendar visualy instead of as a simple list_
+  - [ ] **More aggressive retry on error**
 - [ ] Twitarr Stream
   - [x] See text posts
-  - [ ] See image posts
+  - [ ] **See image posts**
   - [ ] Support custom emoji (`:foo`)
-  - [ ] Post new message
-    - [ ] Post text
-    - [ ] Post image
+  - [ ] **Post new message**
+    - [ ] **Post text**
+    - [ ] **Post image**
   - [ ] Reply
   - [ ] Favourite a tweet
   - [ ] Show only mentions of your account
@@ -38,7 +39,7 @@ _Italics_: desireable new features
   - [ ] Search by hashtag (`#foo`)
   - [ ] Tapping a participant avatar should show their profile
   - [ ] Tapping someone's name (`@foo`) should show their profile
-  - [ ] Moderation
+  - [ ] **Moderation**
 - [ ] Seamail
   - [x] See existing private chats
   - [x] Create new private chat
@@ -50,10 +51,10 @@ _Italics_: desireable new features
 - [ ] Create account
   - [x] Create account support
   - [x] Make it a full page instead of a dialog
-  - [ ] Show the THO disclaimer
+  - [ ] **Show the THO disclaimer**
   - [x] Show and send the per-cabin code field
   - [ ] Show and send the display name field
-  - [ ] Remove e-mail, q&a fields
+  - [ ] **Remove e-mail, q&a fields**
 - [x] Settings
   - [x] Log in / Log out
   - [x] Set the Twitarr URL
@@ -69,15 +70,14 @@ _Italics_: desireable new features
   - [x] E-mail address
   - [ ] Whether to make the e-mail address public
   - [ ] ~~Save / Reset changed fields~~ editing is live
-  - [ ] Remove e-mail, q&a fields
 - [ ] View someone else's profile
-- [ ] Announcements page
+- [ ] **Announcements page**
 - [ ] ~~Link to forums~~
 - [ ] Forums
-  - [ ] View forum list
-  - [ ] View forum
+  - [ ] **View forum list**
+  - [ ] **View forum**
   - [ ] Post new forum
-  - [ ] Reply to forum
+  - [ ] **Reply to forum**
   - [ ] Search
   - [ ] Moderation
 - [ ] ~~List of ship Amenities~~ This information is provided by the ship in more detail.
