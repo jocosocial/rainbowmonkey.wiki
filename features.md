@@ -69,6 +69,7 @@ _Italics_: desireable new features<br>
   - [x] Home
   - [x] Current location
   - [x] E-mail address
+  - [ ] **Pronouns**
   - [ ] Whether to make the e-mail address public
   - [ ] ~~Save / Reset changed fields~~ editing is live
 - [ ] View someone else's profile
