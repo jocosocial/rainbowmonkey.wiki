@@ -59,7 +59,7 @@ _Italics_: desireable new features<br>
   - [ ] **Show the THO disclaimer**
   - [x] Show and send the per-cabin code field
   - [ ] Show and send the display name field
-  - [ ] **Remove e-mail, q&a fields**
+  - [x] Remove e-mail, q&a fields
 - [x] Settings
   - [x] Log in / Log out
   - [ ] **Retry login on network failure**
