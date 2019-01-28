@@ -48,7 +48,7 @@ _Italics_: desireable new features<br>
   - [x] Create new private chat
   - [x] Reply to existing chat
   - [x] List participants at the top of the chat
-  - [ ] Thread view is pretty
+  - [ ] Thread list is pretty (avatars instead of numbers)
   - [ ] Tapping a participant avatar should show their profile
   - [ ] Tapping someone's name (`@foo`) should show their profile
   - [ ] Autocomplete error case should have a retry button (or retry automatically)
