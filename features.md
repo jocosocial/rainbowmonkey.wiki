@@ -25,6 +25,7 @@ _Italics_: desireable new features<br>
   - [ ] Search
   - [ ] _Grid view: Turn the phone sideways to see the calendar visualy instead of as a simple list_
   - [ ] **More aggressive retry on error**
+  - [ ] Force refresh
 - [ ] Twitarr Stream
   - [x] See text posts
   - [ ] **See image posts**
@@ -41,6 +42,7 @@ _Italics_: desireable new features<br>
   - [ ] Tapping a participant avatar should show their profile
   - [ ] Tapping someone's name (`@foo`) should show their profile
   - [ ] **Moderation**
+  - [ ] Force refresh
 - [ ] Seamail
   - [x] See existing private chats
   - [x] Create new private chat
@@ -50,6 +52,7 @@ _Italics_: desireable new features<br>
   - [ ] Tapping a participant avatar should show their profile
   - [ ] Tapping someone's name (`@foo`) should show their profile
   - [ ] Autocomplete error case should have a retry button (or retry automatically)
+  - [ ] Force refresh (topics, thread)
 - [ ] Create account
   - [x] Create account support
   - [x] Make it a full page instead of a dialog
@@ -84,6 +87,7 @@ _Italics_: desireable new features<br>
   - [ ] **Reply to forum**
   - [ ] Search
   - [ ] Moderation
+  - [ ] Force refresh
 - [ ] ~~List of ship Amenities~~ This information is provided by the ship in more detail.
 - [ ] ~~List of ports and themes~~ Should be redundant with event calendar.
   - [ ] ~~Day~~
@@ -97,4 +101,3 @@ _Italics_: desireable new features<br>
 - [x] About page
 - [ ] _Global search_
 - [ ] Handle image loading failures more gracefully
-- [ ] Force refresh (for calendar especially, since we only check once an hour)
