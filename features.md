@@ -49,6 +49,7 @@ _Italics_: desireable new features<br>
   - [ ] Thread view is pretty
   - [ ] Tapping a participant avatar should show their profile
   - [ ] Tapping someone's name (`@foo`) should show their profile
+  - [ ] Autocomplete error case should have a retry button (or retry automatically)
 - [ ] Create account
   - [x] Create account support
   - [x] Make it a full page instead of a dialog
