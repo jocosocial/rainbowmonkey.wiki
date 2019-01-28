@@ -31,7 +31,7 @@ _Italics_: desireable new features<br>
   - [ ] **See image posts**
   - [ ] Support custom emoji (`:foo`)
   - [ ] **Post new message**
-    - [ ] **Post text**
+    - [x] Post text
     - [ ] **Post image**
   - [ ] Reply
   - [ ] Favourite a tweet
