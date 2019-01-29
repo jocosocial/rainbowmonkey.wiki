@@ -100,4 +100,5 @@ _Italics_: desireable new features<br>
 - [x] Karaoke song list
 - [x] About page
 - [ ] _Global search_
+  - [ ] use `/api/v2/search/all/...` then rank the combined results
 - [ ] Handle image loading failures more gracefully
