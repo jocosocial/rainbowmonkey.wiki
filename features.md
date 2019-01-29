@@ -85,6 +85,7 @@ _Italics_: desireable new features<br>
   - [ ] **View forum**
   - [ ] **Post new forum**
   - [ ] **Reply to forum**
+  - [ ] **Post and view images**
   - [ ] Search
   - [ ] Moderation
   - [ ] Force refresh
