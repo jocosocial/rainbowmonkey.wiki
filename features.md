@@ -81,9 +81,9 @@ _Italics_: desireable new features<br>
 - [ ] **Announcements page**
 - [ ] ~~Link to forums~~
 - [ ] Forums
-  - [ ] **View forum list**
+  - [x] View forum list
   - [ ] **View forum**
-  - [ ] Post new forum
+  - [ ] **Post new forum**
   - [ ] **Reply to forum**
   - [ ] Search
   - [ ] Moderation
