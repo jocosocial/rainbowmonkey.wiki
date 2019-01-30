@@ -58,7 +58,7 @@ _Italics_: desireable new features<br>
   - [x] Make it a full page instead of a dialog
   - [ ] **Show the THO disclaimer**
   - [x] Show and send the per-cabin code field
-  - [ ] Show and send the display name field
+  - [x] Show and send the display name field
   - [x] Remove e-mail, q&a fields
 - [x] Settings
   - [x] Log in / Log out
@@ -82,9 +82,9 @@ _Italics_: desireable new features<br>
 - [ ] ~~Link to forums~~
 - [ ] Forums
   - [x] View forum list
-  - [ ] **View forum**
-  - [ ] **Post new forum**
-  - [ ] **Reply to forum**
+  - [x] View forum
+  - [x] Post new forum
+  - [x] Reply to forum
   - [ ] **Post and view images**
   - [ ] Search
   - [ ] Moderation
