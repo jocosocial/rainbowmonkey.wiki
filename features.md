@@ -30,9 +30,9 @@ _Italics_: desireable new features<br>
   - [x] See text posts
   - [x] See image posts
   - [ ] Support custom emoji (`:foo:`)
-  - [ ] Post new message
+  - [x] Post new message
     - [x] Post text
-    - [ ] **Post image**
+    - [x] Post image
   - [ ] Reply
   - [ ] Favourite a tweet
   - [ ] Show only mentions of your account
@@ -74,7 +74,7 @@ _Italics_: desireable new features<br>
   - [x] Home
   - [x] Current location
   - [x] E-mail address
-  - [ ] **Pronouns**
+  - [x] Pronouns
   - [ ] Whether to make the e-mail address public
   - [ ] ~~Save / Reset changed fields~~ editing is live
 - [ ] View someone else's profile
@@ -86,7 +86,7 @@ _Italics_: desireable new features<br>
   - [x] Post new forum
   - [x] Reply to forum
   - [x] View images
-  - [ ] **Post images**
+  - [x] Post images
   - [ ] Search
   - [ ] Moderation
   - [ ] Force refresh
