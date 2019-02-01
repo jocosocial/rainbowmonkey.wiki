@@ -66,7 +66,7 @@ _Italics_: desireable new features<br>
   - [x] Set the Twitarr URL
   - [ ] ~~Set the polling interval~~
   - [ ] ~~Clear the cache~~
-- [ ] Edit profile
+- [x] Edit profile
   - [x] Photo
   - [x] Display name
   - [x] Real name
@@ -75,7 +75,7 @@ _Italics_: desireable new features<br>
   - [x] Current location
   - [x] E-mail address
   - [x] Pronouns
-  - [ ] Whether to make the e-mail address public
+  - [ ] ~~Whether to make the e-mail address public~~ gone from server
   - [ ] ~~Save / Reset changed fields~~ editing is live
 - [ ] View someone else's profile
 - [ ] **Announcements page**
