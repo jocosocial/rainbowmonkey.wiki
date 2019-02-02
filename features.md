@@ -62,7 +62,7 @@ _Italics_: desireable new features<br>
   - [x] Remove e-mail, q&a fields
 - [x] Settings
   - [x] Log in / Log out
-  - [ ] **Retry login on network failure**
+  - [x] Retry login on network failure
   - [x] Set the Twitarr URL
   - [ ] ~~Set the polling interval~~
   - [ ] ~~Clear the cache~~
