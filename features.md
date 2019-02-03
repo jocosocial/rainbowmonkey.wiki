@@ -3,7 +3,7 @@ _Italics_: desireable new features<br>
 **Bold**: critical
 
 - [x] App icon
-- [ ] Android notification icon
+- [x] Android notification icon
 - [ ] **Publish to app stores**
 - [ ] _Push notifications_
   - [x] Basic notifications on Android
