@@ -20,7 +20,7 @@ _Italics_: desireable new features<br>
 - [ ] Calendar of events
   - [x] List of events, sorted by time
   - [ ] **Filter by** ~~Official Events, Shadow Events, All Events,~~ **Followed Events**
-  - [ ] **Follow / Unfollow events**
+  - [x] Follow / Unfollow events
   - [ ] **Jump to today**
   - [ ] Jump to top
   - [ ] Search
