@@ -2,7 +2,8 @@ Regular font: features needed for parity with existing app<br>
 _Italics_: desireable new features<br>
 **Bold**: critical
 
-- [ ] **App icon**
+- [x] App icon
+- [ ] Android notification icon
 - [ ] **Publish to app stores**
 - [ ] _Push notifications_
   - [x] Basic notifications on Android
