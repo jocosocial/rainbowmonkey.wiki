@@ -98,8 +98,8 @@ _Italics_: desireable new features<br>
   - [ ] ~~Theme~~
 - [ ] Server-provided help screen
 - [ ] _Looking For Group: a sub-chat based around a topic for people trying to organize; offer public spaces (lido, game room) or stateroom number as options for space_ (needs server support)
-- [ ] **Updated Deck maps**
-- [ ] **Updated Karaoke song list**
+- [ ] Updated Deck maps (mostly just the atrium changed)
+- [x] Updated Karaoke song list
 - [x] About page
 - [ ] _Global search_
   - [ ] use `/api/v2/search/all/...` then rank the combined results
