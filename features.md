@@ -5,6 +5,7 @@ _Italics_: desireable new features<br>
 - [x] App icon
 - [x] Android notification icon
 - [ ] **Publish to app stores**
+- [ ] **Code of conduct page**
 - [ ] _Push notifications_
   - [x] Basic notifications on Android
   - [x] Notifications appear when app is running and on an unrelated screen
@@ -79,7 +80,8 @@ _Italics_: desireable new features<br>
   - [ ] ~~Whether to make the e-mail address public~~ gone from server
   - [ ] ~~Save / Reset changed fields~~ editing is live
 - [ ] View someone else's profile
-- [ ] **Announcements page**
+- [x] Announcements page
+  - [ ] More aggressive retry on announcements loading failure
 - [ ] ~~Link to forums~~
 - [ ] Forums
   - [x] View forum list
