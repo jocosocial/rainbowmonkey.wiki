@@ -5,7 +5,7 @@ _Italics_: desireable new features<br>
 - [x] App icon
 - [x] Android notification icon
 - [ ] **Publish to app stores**
-- [ ] **Code of conduct page**
+- [x] Code of conduct page
 - [ ] _Push notifications_
   - [x] Basic notifications on Android
   - [x] Notifications appear when app is running and on an unrelated screen
@@ -55,10 +55,10 @@ _Italics_: desireable new features<br>
   - [ ] Tapping someone's name (`@foo`) should show their profile
   - [ ] Autocomplete error case should have a retry button (or retry automatically)
   - [ ] Force refresh (topics, thread)
-- [ ] Create account
+- [x] Create account
   - [x] Create account support
   - [x] Make it a full page instead of a dialog
-  - [ ] **Show the THO disclaimer**
+  - [x] Show the THO disclaimer
   - [x] Show and send the per-cabin code field
   - [x] Show and send the display name field
   - [x] Remove e-mail, q&a fields
