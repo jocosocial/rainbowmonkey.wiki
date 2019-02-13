@@ -42,6 +42,7 @@ _Italics_: desireable new features<br>
   - [ ] See a tweet's thread
   - [ ] Search by hashtag (`#foo`)
   - [ ] Tapping a participant avatar should show their profile
+  - [ ] Tapping a hashtag should show messages using that hashtag
   - [ ] Tapping someone's name (`@foo`) should show their profile
   - [ ] **Moderation**
   - [ ] Force refresh
