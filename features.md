@@ -5,28 +5,30 @@ _Italics_: desireable new features<br>
 - [x] App icon
 - [x] Android notification icon
 - [ ] **Publish to app stores**
+  - [x] Android
+  - [ ] iOS
 - [x] Code of conduct page
 - [ ] _Push notifications_
   - [x] Basic notifications on Android
   - [x] Notifications appear when app is running and on an unrelated screen
-  - [ ] Notifications appear when app is running and showing thread in which new messages appear
-  - [ ] Notifications appear when app is not running
+  - [x] Notifications appear when app is running and showing thread in which new messages appear
+  - [x] Notifications appear when app is not running
   - [ ] Basic notifications on iOS
   - [ ] Background notifications on iOS
   - [ ] Pretty notifications on Android
   - [x] Tapping notification jumps to thread when app isn't running
-  - [ ] Tapping notification jumps to thread when app is running
+  - [x] Tapping notification jumps to thread when app is running
   - [ ] Inline reply in notifications
 - [ ] ~~Information about today: theme, port, date, timezone~~ (This was hard-coded.)
-- [ ] Calendar of events
+- [x] Calendar of events
   - [x] List of events, sorted by time
-  - [ ] **Filter by** ~~Official Events, Shadow Events, All Events,~~ **Followed Events**
+  - [x] **Filter by ~~Official Events, Shadow Events, All Events,~~ Followed Events
   - [x] Follow / Unfollow events
-  - [ ] **Jump to today**
-  - [ ] Jump to top
+  - [x] Jump to today
+  - [x] Jump to top
   - [ ] Search
   - [ ] _Grid view: Turn the phone sideways to see the calendar visualy instead of as a simple list_
-  - [ ] **More aggressive retry on error**
+  - [x] More aggressive retry on error
   - [ ] Force refresh
 - [ ] Twitarr Stream
   - [x] See text posts
@@ -42,19 +44,19 @@ _Italics_: desireable new features<br>
   - [ ] See a tweet's thread
   - [ ] Search by hashtag (`#foo`)
   - [ ] Tapping a hashtag should show the hashtag's search results
-  - [ ] Tapping a participant avatar should show their profile
+  - [x] Tapping a participant avatar should show their profile
   - [ ] Tapping someone's name (`@foo`) should show their profile
   - [ ] **Moderation**
   - [ ] Force refresh
-- [ ] Seamail
+- [x] Seamail
   - [x] See existing private chats
   - [x] Create new private chat
   - [x] Reply to existing chat
   - [x] List participants at the top of the chat
-  - [ ] Thread list is pretty (avatars instead of numbers)
-  - [ ] Tapping a participant avatar should show their profile
+  - [x] Thread list is pretty (avatars instead of numbers)
+  - [x] Tapping a participant avatar should show their profile
   - [ ] Tapping someone's name (`@foo`) should show their profile
-  - [ ] Autocomplete error case should have a retry button (or retry automatically)
+  - [x] Autocomplete error case should have a retry button (or retry automatically)
   - [ ] Force refresh (topics, thread)
 - [x] Create account
   - [x] Create account support
@@ -80,9 +82,9 @@ _Italics_: desireable new features<br>
   - [x] Pronouns
   - [ ] ~~Whether to make the e-mail address public~~ gone from server
   - [ ] ~~Save / Reset changed fields~~ editing is live
-- [ ] View someone else's profile
+- [x] View someone else's profile
 - [x] Announcements page
-  - [ ] More aggressive retry on announcements loading failure
+  - [x] More aggressive retry on announcements loading failure
 - [ ] ~~Link to forums~~
 - [ ] Forums
   - [x] View forum list
@@ -100,7 +102,7 @@ _Italics_: desireable new features<br>
   - [ ] ~~Port name~~
   - [ ] ~~Arrive / Depart times~~
   - [ ] ~~Theme~~
-- [ ] Server-provided help screen
+- [ ] ~~Server-provided help screen~~
 - [ ] _Looking For Group: a sub-chat based around a topic for people trying to organize; offer public spaces (lido, game room) or stateroom number as options for space_ (needs server support)
 - [ ] Updated Deck maps (mostly just the atrium changed)
 - [x] Updated Karaoke song list
