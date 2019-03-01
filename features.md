@@ -4,9 +4,9 @@ _Italics_: desireable new features<br>
 
 - [x] App icon
 - [x] Android notification icon
-- [ ] **Publish to app stores**
+- [x] Publish to app stores
   - [x] Android
-  - [ ] iOS
+  - [x] iOS
 - [x] Code of conduct page
 - [ ] _Push notifications_
   - [x] Basic notifications on Android
@@ -15,7 +15,7 @@ _Italics_: desireable new features<br>
   - [x] Notifications appear when app is not running
   - [ ] Basic notifications on iOS
   - [ ] Background notifications on iOS
-  - [ ] Pretty notifications on Android
+  - [x] Pretty notifications on Android
   - [x] Tapping notification jumps to thread when app isn't running
   - [x] Tapping notification jumps to thread when app is running
   - [ ] Inline reply in notifications
@@ -37,17 +37,17 @@ _Italics_: desireable new features<br>
   - [x] Post new message
     - [x] Post text
     - [x] Post image
-  - [ ] Reply
+  - [x] Reply
   - [ ] Favourite a tweet
   - [ ] Show only mentions of your account
   - [ ] Show only favourited tweets
-  - [ ] See a tweet's thread
+  - [x] See a tweet's thread
   - [ ] Search by hashtag (`#foo`)
   - [ ] Tapping a hashtag should show the hashtag's search results
   - [x] Tapping a participant avatar should show their profile
   - [ ] Tapping someone's name (`@foo`) should show their profile
   - [ ] **Moderation**
-  - [ ] Force refresh
+  - [x] Force refresh
 - [x] Seamail
   - [x] See existing private chats
   - [x] Create new private chat
@@ -57,7 +57,7 @@ _Italics_: desireable new features<br>
   - [x] Tapping a participant avatar should show their profile
   - [ ] Tapping someone's name (`@foo`) should show their profile
   - [x] Autocomplete error case should have a retry button (or retry automatically)
-  - [ ] Force refresh (topics, thread)
+  - [x] Force refresh (topics, thread)
 - [x] Create account
   - [x] Create account support
   - [x] Make it a full page instead of a dialog
@@ -69,7 +69,8 @@ _Italics_: desireable new features<br>
   - [x] Log in / Log out
   - [x] Retry login on network failure
   - [x] Set the Twitarr URL
-  - [ ] ~~Set the polling interval~~
+  - [ ] ~~Set the polling interval when app is active~~
+  - [x] Set the polling interval for notifications
   - [ ] ~~Clear the cache~~
 - [x] Edit profile
   - [x] Photo
@@ -95,7 +96,7 @@ _Italics_: desireable new features<br>
   - [x] Post images
   - [ ] Search
   - [ ] Moderation
-  - [ ] Force refresh
+  - [x] Force refresh
 - [ ] ~~List of ship Amenities~~ This information is provided by the ship in more detail.
 - [ ] ~~List of ports and themes~~ Should be redundant with event calendar.
   - [ ] ~~Day~~
